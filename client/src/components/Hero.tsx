@@ -1,11 +1,13 @@
 /**
  * Hero Section Component
- * 
+ *
  * Design Philosophy: Modern Minimalist
  * - Asymmetric layout with large typography on left
  * - Subtle gradient shape on right
  * - Generous whitespace and breathing room
  * - Multi-language support
+ *
+ * Auto-deployment test: Updated at 2026-01-06
  */
 
 import { ArrowRight } from "lucide-react";
